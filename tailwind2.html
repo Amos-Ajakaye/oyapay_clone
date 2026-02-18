@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Oyapay</title>
+  </head>
+  <body class="bg-gray-300 over">
+    <header>
+      <nav
+        class="fixed w-full flex justify-between items-center p-6 shadow-lg bg-white"
+      >
+        <div class="hover:scale-110 transition duration-300">
+          <span class="text-[30px] font-extrabold text-green-700">oya</span
+          ><span class="text-[30px] font-extrabold text-orange-600">pay</span>
+        </div>
+
+        <div class="hidden sm:block">
+          <ul class="flex gap-[4rem] text-gray-600">
+            <li class="hover:text-green-700 active:text-orange-600">
+              Personal
+            </li>
+            <li class="hover:text-green-700 active:text-orange-600">
+              Business
+            </li>
+            <li class="hover:text-green-700 active:text-orange-600">Help</li>
+          </ul>
+        </div>
+        <div class="text-2xl md:hidden"><i class="fa-solid fa-bars"></i></div>
+
+        <button
+          class="text-white bg-green-700 w-[88px] h-[44px] rounded-full text-[18px] hover:bg-green-400 hover:scale-110 transition duration-300"
+        >
+          Login
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="pt-62 h-[90vh] bg-gray-200 px-8">
+        <div>
+          <div
+            class="md:text-[40px] font-extrabold lg:text-[60px] font-extrabold"
+          >
+            <h1 class="flex justify-center text-gray-800">
+              Send Money to Grandma
+            </h1>
+            <p class="text-green-700 flex justify-center">in 2 Seconds.</p>
+          </div>
+          <p class="text-gray-600 flex justify-center mt-12 text-center">
+            No "Network Issue", no "Bank Statement" stress. Just fast, reliable
+            transfers to any <br />bank in Nigeria at the speed of light.
+          </p>
+
+          <div class="mt-12 gap-[2rem] flex justify-center items-center">
+            <button
+              class="w-[12rem] h-[4.2rem] bg-gray-800 text-white rounded-[8px] hover:scale-110 transition duration-300 hover:bg-gray-700"
+            >
+              Download App
+            </button>
+            <button
+              class="w-[12rem] h-[4.2rem] border-2 border-gray-400 rounded-[8px] hover:scale-110 transition duration-300"
+            >
+              Learn More
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="bg-gray-300 max-h-[100%] border-b-2 border-b-gray-400 mb-20 mx-4 mt-14 pb-30"
+      >
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-10">
+          <div
+            class="max-w-[28rem] max-h-[20rem] bg-white rounded-[18px] p-10 pl-22 border-b-8 border-green-700 hover:scale-105 transition duration-500 hover:border-t-8 border-green-600 shadow-2xl"
+          >
+            <img class="w-20 h-20" src="./Images/Line.png" alt="" />
+            <h3 class="text-[24px] font-bold text-gray-800 mt-4">
+              Instant Transfer
+            </h3>
+            <div class="text-gray-600 mt-4">
+              <h5>Money drops before the alert enters</h5>
+              <h5>No more waiting at the POS stand</h5>
+            </div>
+          </div>
+
+          <div
+            class="max-w-[28rem] max-h-[20rem] bg-white rounded-[18px] p-10 pl-22 border-b-8 border-yellow-600 hover:scale-105 transition duration-500 hover:border-t-8 border-yellow-600 shadow-2xl"
+          >
+            <img class="w-20 h-20" src="./IMAGE/3d lock.png" alt="" />
+            <h3 class="text-[24px] font-bold text-gray-800 mt-4">
+              Iron Security
+            </h3>
+            <div class="text-gray-600 mt-4">
+              <h5>Money drops before the alert enters</h5>
+              <h5>No more waiting at the POS stand</h5>
+            </div>
+          </div>
+
+          <div
+            class="max-w-[28rem] max-h-[20rem] bg-white rounded-[18px] p-10 pl-22 border-b-8 border-blue-600 hover:scale-105 transition duration-500 hover:border-t-8 border-blue-600 shadow-2xl"
+          >
+            <img class="w-20 h-20" src="./IMAGE/Money bag.png" alt="" />
+            <h3 class="text-[24px] font-bold text-gray-800 mt-4">
+              Zero Hidden Fees
+            </h3>
+            <div class="text-gray-600 mt-4">
+              <h5>Money drops before the alert enters</h5>
+              <h5>No more waiting at the POS stand</h5>
+            </div>
+          </div>
+        </div>
+        <div
+          class="lg:max-w-[100rem] max-h-[18rem] bg-green-700 text-center rounded-[20px] mt-32 py-18 px-auto mx-auto"
+        >
+          <h3 class="text-white font-bold text-[24px]">
+            Ready to stop carrying cash?
+          </h3>
+          <button
+            class="text-white text-[20px] w-60 h-12 bg-orange-600 rounded-[24px] font-bold mb-32 mt-4 hover:scale-110 transition duration-300"
+          >
+            Join oyapay now!
+          </button>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <h3 class="text-gray-600 flex justify-center mb-18">
+        © 2026 OyaPay Tech, Built for the street of Nigeria, NG
+      </h3>
+    </footer>
+  </body>
+</html>
